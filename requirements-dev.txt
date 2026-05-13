@@ -1,0 +1,22 @@
+# Development Requirements
+# Install with: pip install -r requirements-dev.txt
+
+# Base requirements
+-r requirements.txt
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Code quality
+pylint==3.0.3
+black==23.12.1
+flake8==6.1.0
+isort==5.13.2
+
+# Documentation
+sphinx==7.2.6
+
+# Development tools
+ipython==8.19.0
+jupyter==1.0.0
